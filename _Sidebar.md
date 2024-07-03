@@ -22,6 +22,14 @@
     <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/Kafka">Kafka</a></li>
 </ul>
 <h3>프론트엔드</h3>
+<ul>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/Next%E2%80%90Auth">Next‐Auth</a></li>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/npm%EA%B3%BC-yarn">npm과 yarn</a></li>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/yarn-zero%E2%80%90install">yarn zero‐install</a></li>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/Zustand%EC%9D%98-slice-%ED%8C%A8%ED%84%B4">Zustand의 slice 패턴</a></li>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/%EC%99%B8%EB%B6%80-%ED%8F%B0%ED%8A%B8-%EC%A0%81%EC%9A%A9">외부 폰트 적용</a></li>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/Zustand-%EC%A0%95%EB%A6%AC">Zustand 정리</a></li>
+</ul>
 
 <h1>💥Trouble Shooting</h1>
 
