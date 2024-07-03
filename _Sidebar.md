@@ -32,6 +32,31 @@
 </ul>
 
 <h1>💥Trouble Shooting</h1>
+<h3>백엔드</h3>
+<ul>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/private-key-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EC%A0%81%EC%9A%A9%EC%95%88%EB%90%A8">private key 환경변수 적용안됨</a></li>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/gateway-%EC%97%AC%EB%9F%AC%EA%B0%9C-%EB%9D%BC%EC%9A%B0%ED%8C%85-%ED%95%98%EA%B8%B0">gateway 여러개 라우팅 하기</a></li>
+    <li><a href="">제목</a></li>
+    <li><a href="">제목</a></li>
+    <li><a href="">제목</a></li>
+    <li><a href="">제목</a></li>
+</ul>
+<h3>프론트엔드</h3>
+<ul>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/Yarn-Prettier-%EC%84%A4%EC%A0%95">Yarn Prettier 설정</a></li>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/NEXTAUTH_URL,-NO_SECRET-%EB%AC%B8%EC%A0%9C">NEXTAUTH_URL, NO_SECRET 문제</a></li>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/Yarn-Berry,-TypeScript-%EA%B0%84-%ED%98%B8%ED%99%98%EC%84%B1-%EB%AC%B8%EC%A0%9C">Yarn Berry, TypeScript 간 호환성 문제</a></li>
+    <li><a href="">제목</a></li>
+    <li><a href="">제목</a></li>
+    <li><a href="">제목</a></li>
+</ul>
+<h3>CI/CD</h3>
+<ul>
+    <li><a href="">제목</a></li>
+    <li><a href="">제목</a></li>
+    <li><a href="">제목</a></li>
+</ul>
+
 
 <h1>🧷Convention</h1>
 <h3>공통</h3>
