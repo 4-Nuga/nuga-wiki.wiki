@@ -35,5 +35,13 @@
 
 <h1>🧷Convention</h1>
 <h3>공통</h3>
+<ul>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/Git-Commit-Message-Convention">Git Commit Message Convention</a></li>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/Code-Convention">Code Convention</a></li>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/Git-Convention">Git Convention</a></li>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/%EC%9D%B4%EC%8A%88-%ED%85%9C%ED%94%8C%EB%A6%BF-%EC%83%9D%EC%84%B1-%EB%B0%A9%EB%B2%95">이슈 템플릿 생성 방법</a></li>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/label-%EC%BB%A4%EC%8A%A4%ED%85%80-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0">label 커스텀 적용하기</a></li>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/PR-%ED%85%9C%ED%94%8C%EB%A6%BF-%EC%83%9D%EC%84%B1-%EB%B0%A9%EB%B2%95">PR 템플릿 생성 방법</a></li>
+</ul>
 <h3>백엔드</h3>
 <h3>프론트엔드</h3>
