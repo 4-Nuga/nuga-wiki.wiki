@@ -44,4 +44,14 @@
     <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/PR-%ED%85%9C%ED%94%8C%EB%A6%BF-%EC%83%9D%EC%84%B1-%EB%B0%A9%EB%B2%95">PR 템플릿 생성 방법</a></li>
 </ul>
 <h3>백엔드</h3>
+<ul>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/URI-%EC%BB%A8%EB%B2%A4%EC%85%98">URI 컨벤션</a></li>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/Spring-%EC%BB%A8%EB%B2%A4%EC%85%98">Spring 컨벤션</a></li>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/IntelliJ-Java-%EC%BD%94%EB%94%A9%EC%BB%A8%EB%B2%A4%EC%85%98">IntelliJ Java 코딩컨벤션</a></li>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/HTTP-%EB%A9%94%EC%84%9C%EB%93%9C-%EC%84%A4%EA%B3%84">HTTP 메서드 설계</a></li>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/HTTP-%EC%83%81%ED%83%9C%EC%BD%94%EB%93%9C">HTTP 상태코드</a></li>
+</ul>
 <h3>프론트엔드</h3>
+<ul>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/Next.js-%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0">Next.js 폴더 구조</a></li>
+</ul>
