@@ -15,7 +15,7 @@
 
 ### 참고
 
-[[https://lasbe.tistory.com/191#📒_zero-install_작동방식](https://lasbe.tistory.com/191#%F0%9F%93%92_zero-install_%EC%9E%91%EB%8F%99%EB%B0%A9%EC%8B%9D)](https://lasbe.tistory.com/191#%F0%9F%93%92_zero-install_%EC%9E%91%EB%8F%99%EB%B0%A9%EC%8B%9D)
+[https://lasbe.tistory.com/191#📒_zero-install_작동방식](https://lasbe.tistory.com/191#%F0%9F%93%92_zero-install_%EC%9E%91%EB%8F%99%EB%B0%A9%EC%8B%9D)(https://lasbe.tistory.com/191#%F0%9F%93%92_zero-install_%EC%9E%91%EB%8F%99%EB%B0%A9%EC%8B%9D)
 
 https://helloinyong.tistory.com/341
 
