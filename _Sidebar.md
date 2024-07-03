@@ -36,25 +36,18 @@
 <ul>
     <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/private-key-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EC%A0%81%EC%9A%A9%EC%95%88%EB%90%A8">private key 환경변수 적용안됨</a></li>
     <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/gateway-%EC%97%AC%EB%9F%AC%EA%B0%9C-%EB%9D%BC%EC%9A%B0%ED%8C%85-%ED%95%98%EA%B8%B0">gateway 여러개 라우팅 하기</a></li>
-    <li><a href="">제목</a></li>
-    <li><a href="">제목</a></li>
-    <li><a href="">제목</a></li>
-    <li><a href="">제목</a></li>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/Kafka-%EC%BB%A8%EC%8A%88%EB%A8%B8%EA%B0%80-%EB%A9%94%EC%8B%9C%EC%A7%80%EB%A5%BC-%EB%AA%BB%EB%B0%9B%EC%98%A4%EB%8A%94-%EB%AC%B8%EC%A0%9C">Kafka 컨슈머가 메시지를 못받오는 문제</a></li>
 </ul>
 <h3>프론트엔드</h3>
 <ul>
     <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/Yarn-Prettier-%EC%84%A4%EC%A0%95">Yarn Prettier 설정</a></li>
     <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/NEXTAUTH_URL,-NO_SECRET-%EB%AC%B8%EC%A0%9C">NEXTAUTH_URL, NO_SECRET 문제</a></li>
     <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/Yarn-Berry,-TypeScript-%EA%B0%84-%ED%98%B8%ED%99%98%EC%84%B1-%EB%AC%B8%EC%A0%9C">Yarn Berry, TypeScript 간 호환성 문제</a></li>
-    <li><a href="">제목</a></li>
-    <li><a href="">제목</a></li>
-    <li><a href="">제목</a></li>
 </ul>
 <h3>CI/CD</h3>
 <ul>
-    <li><a href="">제목</a></li>
-    <li><a href="">제목</a></li>
-    <li><a href="">제목</a></li>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/Jenkins-%EB%8A%90%EB%A6%BC-%EB%AC%B8%EC%A0%9C">Jenkins 느림 문제</a></li>
+    <li><a href="https://github.com/4-Nuga/nuga-wiki/wiki/%EB%B0%B0%ED%8F%AC-%EC%8B%9C-%ED%95%84%EC%9A%94%ED%95%9C-%ED%8C%8C%EC%9D%BC-ec2%EC%97%90-%ED%95%A9%EC%B9%98%EA%B8%B0">배포 시 필요한 파일 ec2에 합치기</a></li>
 </ul>
 
 
