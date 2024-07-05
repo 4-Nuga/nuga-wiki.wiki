@@ -51,7 +51,7 @@ Status: active
 ```
 
 1. 새로운 터미널을 띄워 ssh 접속해 본다.
-C:\> ssh -i 팀.pem [[ubuntu@팀.p.ssafy.io](mailto:ubuntu@xn--x87b.p.ssafy.io)](mailto:ubuntu@xn--x87b.p.ssafy.io)
+C:\> ssh -i 팀.pem [[ubuntu@도메인]
 2. ufw 구동된 상태에서 80 포트 추가하기
 
 ```bash
